@@ -1,0 +1,135 @@
+[
+  {
+    "id": "1",
+    "type": "multiple_choice",
+    "options": [
+      "A) R1 is a symmetric relation but not R2.",
+      "B) R2 is a symmetric relation but not R1.",
+      "C) Both R1 and R2 are symmetric.",
+      "D) Neither R1 nor R2 is symmetric."
+    ],
+    "correct_answer": "B) R2 is a symmetric relation but not R1.",
+    "correct_answers": [
+      "B) R2 is a symmetric relation but not R1."
+    ],
+    "multiple_correct": false,
+    "image_file": "01.png"
+  },
+  {
+    "id": "2",
+    "type": "multiple_choice",
+    "options": [
+      "A) No practical car has sun-roof.",
+      "B) Some wagons are expensive.",
+      "C) Cars with sun-roof are not practical.",
+      "D) No wagon has a sun-roof."
+    ],
+    "correct_answer": "D) No wagon has a sun-roof.",
+    "correct_answers": [
+      "D) No wagon has a sun-roof."
+    ],
+    "multiple_correct": false,
+    "image_file": "02.png"
+  },
+  {
+    "id": "3",
+    "type": "numeric",
+    "options": [],
+    "correct_answer": "10",
+    "correct_answers": [
+      "10"
+    ],
+    "multiple_correct": false,
+    "image_file": "03.png"
+  },
+  {
+    "id": "4",
+    "type": "numeric",
+    "options": [],
+    "correct_answer": "15",
+    "correct_answers": [
+      "15"
+    ],
+    "multiple_correct": false,
+    "image_file": "04.png"
+  },
+  {
+    "id": "5",
+    "type": "numeric",
+    "options": [],
+    "correct_answer": "53",
+    "correct_answers": [
+      "53"
+    ],
+    "multiple_correct": false,
+    "image_file": "05.png"
+  },
+  {
+    "id": "6",
+    "type": "numeric",
+    "options": [],
+    "correct_answer": "1",
+    "correct_answers": [
+      "1"
+    ],
+    "multiple_correct": false,
+    "image_file": "06.png"
+  },
+  {
+    "id": "7",
+    "type": "multiple_choice",
+    "options": [
+      "(A) If R and S are any two reflexive relation on a set A, then R n S and R U S are also reflexive",
+      "(B) If R and S are any two Symmetric relation on a set A, then R n S and R U S are also Symmetric",
+      "(C) If R and S are any two antisymmetric relation on a set A, then R n S and R U S are also antisymmetric",
+      "(D) If R and S are any two transitive relation on a set A, then R n S and R U S are also transitive"
+    ],
+    "correct_answer": "(A) If R and S are any two reflexive relation on a set A, then R n S and R U S are also reflexive, (B) If R and S are any two Symmetric relation on a set A, then R n S and R U S are also Symmetric",
+    "correct_answers": [
+      "(A) If R and S are any two reflexive relation on a set A, then R n S and R U S are also reflexive",
+      "(B) If R and S are any two Symmetric relation on a set A, then R n S and R U S are also Symmetric"
+    ],
+    "multiple_correct": true,
+    "image_file": "07.png"
+  },
+  {
+    "id": "8",
+    "type": "multiple_choice",
+    "options": [
+      "(A) The number of symmetric relations is $2^{10}$",
+      "(B) The number of symmetric relations which contain (x, y) is $2^9$",
+      "(C) The number of relations which is anti-symmetric and contain (x, y) is $2^4 . 3^5$",
+      "(D) The number of relations which is reflexive, symmetric and anti-symmetric is 1"
+    ],
+    "correct_answer": "(A) The number of symmetric relations is $2^{10}$, (B) The number of symmetric relations which contain (x, y) is $2^9$, (C) The number of relations which is anti-symmetric and contain (x, y) is $2^4 . 3^5$",
+    "correct_answers": [
+      "(A) The number of symmetric relations is $2^{10}$",
+      "(B) The number of symmetric relations which contain (x, y) is $2^9$",
+      "(C) The number of relations which is anti-symmetric and contain (x, y) is $2^4 . 3^5$"
+    ],
+    "multiple_correct": true,
+    "image_file": "08.png"
+  },
+  {
+    "id": "9",
+    "type": "numeric",
+    "options": [],
+    "correct_answer": "25",
+    "correct_answers": [
+      "25"
+    ],
+    "multiple_correct": false,
+    "image_file": "09.png"
+  },
+  {
+    "id": "10",
+    "type": "numeric",
+    "options": [],
+    "correct_answer": "1232",
+    "correct_answers": [
+      "1232"
+    ],
+    "multiple_correct": false,
+    "image_file": "10.png"
+  }
+]

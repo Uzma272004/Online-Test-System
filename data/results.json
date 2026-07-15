@@ -1,0 +1,182 @@
+{
+  "admin_QG2BBJ_1774504781": {
+    "student_name": "admin",
+    "test_code": "QG2BBJ",
+    "answers": {
+      "0": "A) R1 is a symmetric relation but not R2."
+    },
+    "time_per_question": {
+      "0": 5.328667163848877
+    },
+    "score": -10,
+    "total": 40,
+    "skipped": [],
+    "timestamp": "2026-03-26T11:29:41.430182"
+  },
+  "admin_QG2BBJ_1774504850": {
+    "student_name": "admin",
+    "test_code": "QG2BBJ",
+    "answers": {
+      "0": "A) R1 is a symmetric relation but not R2.",
+      "1": "A) No practical car has sun-roof.",
+      "2": "C) Cars with sun-roof are not practical.",
+      "3": "C) 12",
+      "4": "52",
+      "5": "C) 3",
+      "6": "D) If R and S are any two transitive relation on a set A, then R n S and R U S are also transitive",
+      "7": "A) The number of symmetric relations is $2^{10}$",
+      "8": "B) 25",
+      "9": "B) 1232"
+    },
+    "time_per_question": {
+      "0": 6.499249458312988,
+      "1": 4.693222284317017,
+      "2": 4.174554347991943,
+      "3": 3.313584804534912,
+      "4": 4.354480504989624,
+      "5": 3.9488401412963867,
+      "6": 4.6772215366363525,
+      "7": 3.883226156234741,
+      "8": 3.567279100418091
+    },
+    "score": 0,
+    "total": 40,
+    "skipped": [],
+    "timestamp": "2026-03-26T11:30:50.198709"
+  },
+  "admin_QG2BBJ_1774506452": {
+    "student_name": "admin",
+    "test_code": "QG2BBJ",
+    "answers": {
+      "0": "B) R2 is a symmetric relation but not R1.",
+      "1": "B) Some wagons are expensive.",
+      "2": "A) No practical car has sun-roof.",
+      "3": "D) 18",
+      "4": "53",
+      "5": "B) 2",
+      "6": "A) If R and S are any two reflexive relation on a set A, then R n S and R U S are also reflexive",
+      "7": "D) The number of relations which is reflexive, symmetric and anti-symmetric is 1",
+      "8": "A) 22",
+      "9": "D) 1232"
+    },
+    "time_per_question": {
+      "0": 6.122578859329224,
+      "1": 20.55242919921875,
+      "2": 4.261765718460083,
+      "3": 3.2177157402038574,
+      "4": 4.061817169189453,
+      "5": 3.8300468921661377,
+      "6": 4.763777732849121,
+      "7": 3.309671401977539,
+      "8": 3.83994460105896
+    },
+    "score": 15,
+    "total": 40,
+    "skipped": [],
+    "timestamp": "2026-03-26T11:57:32.825476"
+  },
+  "abc_QG2BBJ_1774511055": {
+    "student_name": "abc",
+    "test_code": "QG2BBJ",
+    "answers": {
+      "0": "A) R1 is a symmetric relation but not R2."
+    },
+    "time_per_question": {},
+    "score": -10,
+    "total": 40,
+    "skipped": [],
+    "timestamp": "2026-03-26T13:14:15.620350"
+  },
+  "abc_A09W32_1774520222": {
+    "student_name": "abc",
+    "test_code": "A09W32",
+    "answers": {
+      "0": "A) R1 is a symmetric relation but not R2.",
+      "1": "A) No practical car has sun-roof.",
+      "2": "C) Cars with sun-roof are not practical.",
+      "3": "C) 12",
+      "4": "54",
+      "5": "C) 3",
+      "6": "A) If R and S are any two reflexive relation on a set A, then R n S and R U S are also reflexive",
+      "7": "C) The number of relations which is anti-symmetric and contain (x, y) is $2^4 . 3^5$",
+      "8": "B) 25",
+      "9": "A) 1232"
+    },
+    "time_per_question": {
+      "0": 10.157044887542725,
+      "1": 2.8414859771728516,
+      "2": 2.8474550247192383,
+      "3": 3.486271858215332,
+      "4": 3.210158109664917,
+      "5": 4.6356236934661865,
+      "6": 3.6562185287475586,
+      "7": 4.542628049850464,
+      "8": 3.828625440597534
+    },
+    "score": 5,
+    "total": 40,
+    "skipped": [],
+    "timestamp": "2026-03-26T15:47:02.862611"
+  },
+  "abc_A09W32_1774521169": {
+    "student_name": "abc",
+    "test_code": "A09W32",
+    "answers": {
+      "0": "A) R1 is a symmetric relation but not R2.",
+      "1": "A) No practical car has sun-roof.",
+      "2": "C) Cars with sun-roof are not practical.",
+      "3": "A) 15",
+      "4": "55",
+      "5": "A) 1",
+      "6": "C) If R and S are any two antisymmetric relation on a set A, then R n S and R U S are also antisymmetric",
+      "7": "A) The number of symmetric relations is $2^{10}$",
+      "8": "C) 28"
+    },
+    "time_per_question": {
+      "0": 11.609379529953003,
+      "1": 3.880182981491089,
+      "2": 9.735661268234253,
+      "3": 3.4978880882263184,
+      "4": 4.555569410324097,
+      "5": 4.014114856719971,
+      "6": 3.581732749938965,
+      "7": 3.9388504028320312,
+      "8": 3.904474973678589
+    },
+    "score": 5,
+    "total": 40,
+    "skipped": [],
+    "timestamp": "2026-03-26T16:02:49.386210"
+  },
+  "admin_A09W32_1774528691": {
+    "student_name": "admin",
+    "test_code": "A09W32",
+    "answers": {
+      "0": "B) R2 is a symmetric relation but not R1.",
+      "1": "A) No practical car has sun-roof.",
+      "2": "C) Cars with sun-roof are not practical.",
+      "3": "C) 12",
+      "4": "52",
+      "5": "B) 2",
+      "6": "B) If R and S are any two Symmetric relation on a set A, then R n S and R U S are also Symmetric",
+      "7": "A) The number of symmetric relations is $2^{10}$",
+      "8": "D) 30",
+      "9": "B) 1232"
+    },
+    "time_per_question": {
+      "0": 10.129108190536499,
+      "1": 2.7931907176971436,
+      "2": 3.5116968154907227,
+      "3": 3.5938549041748047,
+      "4": 3.8994855880737305,
+      "5": 3.4201853275299072,
+      "6": 3.539161443710327,
+      "7": 3.6169135570526123,
+      "8": 3.455998659133911
+    },
+    "score": 0,
+    "total": 40,
+    "skipped": [],
+    "timestamp": "2026-03-26T18:08:11.236954"
+  }
+}

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "1",
+    "type": "multiple_choice",
+    "options": [
+      "A) R1 is a symmetric relation but not R2.",
+      "B) R2 is a symmetric relation but not R1.",
+      "C) Both R1 and R2 are symmetric.",
+      "D) Neither R1 nor R2 is symmetric."
+    ],
+    "correct_answer": "B) R2 is a symmetric relation but not R1.",
+    "image_file": "01.png"
+  },
+  {
+    "id": "2",
+    "type": "multiple_choice",
+    "options": [
+      "A) No practical car has sun-roof.",
+      "B) Some wagons are expensive.",
+      "C) Cars with sun-roof are not practical.",
+      "D) No wagon has a sun-roof."
+    ],
+    "correct_answer": "D) No wagon has a sun-roof.",
+    "image_file": "02.png"
+  },
+  {
+    "id": "3",
+    "type": "multiple_choice",
+    "options": [
+      "A) No practical car has sun-roof.",
+      "B) Some wagons are expensive.",
+      "C) Cars with sun-roof are not practical.",
+      "D) No wagon has a sun-roof."
+    ],
+    "correct_answer": "A) No practical car has sun-roof.",
+    "image_file": "03.png"
+  },
+  {
+    "id": "4",
+    "type": "multiple_choice",
+    "options": [
+      "A) 15",
+      "B) 10",
+      "C) 12",
+      "D) 18"
+    ],
+    "correct_answer": "A) 15",
+    "image_file": "04.png"
+  },
+  {
+    "id": "5",
+    "type": "numeric",
+    "options": [
+      "52",
+      "53",
+      "54",
+      "55"
+    ],
+    "correct_answer": "53",
+    "image_file": "05.png"
+  },
+  {
+    "id": "6",
+    "type": "multiple_choice",
+    "options": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 0"
+    ],
+    "correct_answer": "A) 1",
+    "image_file": "06.png"
+  },
+  {
+    "id": "7",
+    "type": "multiple_choice",
+    "options": [
+      "A) If R and S are any two reflexive relation on a set A, then R n S and R U S are also reflexive",
+      "B) If R and S are any two Symmetric relation on a set A, then R n S and R U S are also Symmetric",
+      "C) If R and S are any two antisymmetric relation on a set A, then R n S and R U S are also antisymmetric",
+      "D) If R and S are any two transitive relation on a set A, then R n S and R U S are also transitive"
+    ],
+    "correct_answer": "A) If R and S are any two reflexive relation on a set A, then R n S and R U S are also reflexive",
+    "image_file": "07.png"
+  },
+  {
+    "id": "8",
+    "type": "multiple_choice",
+    "options": [
+      "A) The number of symmetric relations is $2^{10}$",
+      "B) The number of symmetric relations which contain (x, y) is $2^9$",
+      "C) The number of relations which is anti-symmetric and contain (x, y) is $2^4 . 3^5$",
+      "D) The number of relations which is reflexive, symmetric and anti-symmetric is 1"
+    ],
+    "correct_answer": "A) The number of symmetric relations is $2^{10}$",
+    "image_file": "08.png"
+  },
+  {
+    "id": "9",
+    "type": "multiple_choice",
+    "options": [
+      "A) 22",
+      "B) 25",
+      "C) 28",
+      "D) 30"
+    ],
+    "correct_answer": "B) 25",
+    "image_file": "09.png"
+  },
+  {
+    "id": "10",
+    "type": "multiple_choice",
+    "options": [
+      "A) 126",
+      "B) 1260",
+      "C) 12600",
+      "D) 1232"
+    ],
+    "correct_answer": "D) 1232",
+    "image_file": "10.png"
+  }
+]
